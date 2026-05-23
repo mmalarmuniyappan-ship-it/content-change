@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .name{
+        color: purple;
+        font-weight: bold;
+    }
+    button{
+        background-color: blue;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: palegreen;
+
+    }
+</style>
+<body>
+    <h2 class="name">super</h2>
+    <h2 class="name">good</h2>
+    <h1>super</h1>
+    <button onclick="changetext()">textchange</button>
+    <script>
+        function changetext(){
+            let x=document.getElementsByClassName("name")
+            for(let i=0; i<x.length;i++){
+                x[i].textContent="not good"
+            }
+        }
+    </script>
+</body>
+</html>
